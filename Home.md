@@ -1,6 +1,6 @@
 ¡Bienvenido a todolegal-graphics wiki!
 
-# Paleta de colores
+# 🎨 Paleta de colores
 
 
 ## Azul Oscuro (Parece negro, pero no es)
