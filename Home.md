@@ -2,9 +2,9 @@
 
 # Paleta de colores
 
-![Color azul oscuro legal](https://i.ibb.co/Ws883yH/Color-Azul-Oscuro-Legal.png)
-## Azul Oscuro (Parece negro, pero no es)
 
+## Azul Oscuro (Parece negro, pero no es)
+![Color azul oscuro legal](https://i.ibb.co/Ws883yH/Color-Azul-Oscuro-Legal.png)
 Hex: 171f2aff
 
 RGB: 23, 31, 42
