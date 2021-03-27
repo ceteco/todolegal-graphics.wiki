@@ -8,7 +8,7 @@ Hex: 171f2aff
 RGB: 23, 31, 42
 
 
-## Rojo
+## Rojo Legal
 
 Hex: ff5534ff
 
