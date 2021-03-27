@@ -11,6 +11,7 @@ Hex: 171f2aff
 RGB: 23, 31, 42
 
 
+
 ## Rojo Legal
 ![Color rojo legal](https://i.ibb.co/mcndDwt/Color-Rojo-Legal.png)
 
