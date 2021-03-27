@@ -4,7 +4,7 @@
 
 
 ## Azul Oscuro (Parece negro, pero no es)
-![Color azul oscuro legal](https://i.ibb.co/4VhDJvy/Color-Azul-Oscuro-Legal.png)
+![Color azul oscuro legal](https://i.ibb.co/J2Wyr8z/Color-Azul-Oscuro-Legal.png)
 
 Hex: 263238ff
 
