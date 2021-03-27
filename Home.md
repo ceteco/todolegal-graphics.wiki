@@ -1,7 +1,7 @@
 ¡Bienvenido a todolegal-graphics wiki!
 
 # Paleta de colores
-## Azul Oscuro (Parece negro pero no es)
+## Azul Oscuro (Parece negro, pero no es)
 
 Hex: 171f2aff
 
