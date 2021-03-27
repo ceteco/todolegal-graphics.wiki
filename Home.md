@@ -1,6 +1,8 @@
 ¡Bienvenido a todolegal-graphics wiki!
 
 # Paleta de colores
+
+![Color azul oscuro legal](https://i.ibb.co/Ws883yH/Color-Azul-Oscuro-Legal.png)
 ## Azul Oscuro (Parece negro, pero no es)
 
 Hex: 171f2aff
