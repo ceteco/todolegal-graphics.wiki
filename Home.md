@@ -6,9 +6,9 @@
 ## Azul Oscuro (Parece negro, pero no es)
 ![Color azul oscuro legal](https://i.ibb.co/4VhDJvy/Color-Azul-Oscuro-Legal.png)
 
-Hex: 171f2aff
+Hex: 263238ff
 
-RGB: 23, 31, 42
+RGB: 38, 50, 56
 
 
 
